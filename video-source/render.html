@@ -11,7 +11,7 @@ html,body{margin:0;background:#000}
 </style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script>
-const W=1920,H=1080,FPS=30,DUR=27;
+const W=1920,H=1080,FPS=30,DUR=25.3;
 const cv=document.getElementById('c'),ctx=cv.getContext('2d');
 function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -132,7 +132,7 @@ function drawCover(c,img,x,y,w,h,fy=.28){const ir=img.width/img.height,r=w/h;let
 function s1(t){ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);
   const g=ctx.createRadialGradient(W/2,H*.45,0,W/2,H*.45,900);g.addColorStop(0,'#1d170b');g.addColorStop(1,'#000');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   particles(t,seg(t,0,1));
-  logoReveal(W/2,150,900,seg(t,.15,1.2),seg(t,1.0,2.3),seg(t,2.4,3.3),1);
+  logoReveal(W/2,150,900,seg(t,.05,.6),seg(t,.45,1.15),seg(t,1.1,1.65),1);
   vignette()}
 
 /* ---------- scene 2: prints on table ---------- */
@@ -274,7 +274,7 @@ function s6(t){ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);
   ctx.font='600 60px MS';ctx.letterSpacing='6px';ctx.fillStyle=gold(ctx,700,0,1220,0);ctx.fillText('073 072 8345',W/2+2,930+(1-c)*16);
   ctx.restore();vignette()}
 
-const SC=[[s1,0,3.7],[s2,3.7,8.6],[s3,8.6,14.6],[s4,14.6,19.6],[s5,19.6,24],[s6,24,27]];
+const SC=[[s1,0,2],[s2,2,6.9],[s3,6.9,12.9],[s4,12.9,17.9],[s5,17.9,22.3],[s6,22.3,25.3]];
 window.renderFrame=t=>{ctx.save();ctx.letterSpacing='0px';ctx.filter='none';
   for(const [f,a,b] of SC)if(t>=a&&t<b){const lt=t-a;f(lt);const fade=Math.min(seg(lt,0,.4),seg(b-t,0,.4));if(fade<1){ctx.fillStyle=`rgba(0,0,0,${1-eio(fade)})`;ctx.fillRect(0,0,W,H)}break}
   ctx.restore()};

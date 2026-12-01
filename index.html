@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wise Everlasting — Printing & Branding</title>
+<meta name="description" content="Wise Everlasting Printing & Branding — photo prints, enlargements from A4 to A0, canvas prints and custom mugs. Where quality meets creativity.">
+<meta name="theme-color" content="#0a0907">
+<link rel="preload" href="assets/wise-everlasting-showreel.mp4" as="video" type="video/mp4">
+<style>
+@font-face{font-family:"Playfair Display";src:url(assets/fonts/playfair-display-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(assets/fonts/playfair-display-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(assets/fonts/playfair-display-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Montserrat;src:url(assets/fonts/montserrat-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  color-scheme:dark;
+  --black:#0a0907; --ink:#12100c; --panel:#17140f; --line:rgba(212,175,85,.22);
+  --gold:#d4af55; --gold-hi:#f3dc93; --gold-lo:#9a7330;
+  --text:#efe7d6; --muted:#a89d86;
+  --gold-grad:linear-gradient(100deg,#8a6421 0%,#e9c86a 25%,#fff0b3 45%,#d4a945 62%,#f3d27c 80%,#94692a 100%);
+  --serif:"Playfair Display",Georgia,serif; --sans:Montserrat,"Segoe UI",Arial,sans-serif;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-variant-numeric:lining-nums;background:var(--black);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.gold-text{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font-weight:600;font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--gold)}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.12;margin:14px 0 18px}
+.lead{color:var(--muted);max-width:620px;font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;font:600 .8rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--gold);transition:.3s;cursor:pointer}
+.btn-gold{background:var(--gold-grad);color:#15110a;border-color:transparent;background-size:160% 100%}
+.btn-gold:hover{background-position:100% 0;box-shadow:0 10px 30px rgba(212,175,85,.3)}
+.btn-ghost{color:var(--gold-hi);background:rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:var(--gold);color:#15110a}
+section{padding:120px 0;position:relative}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(10,9,7,.88);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:1400px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:40px;width:auto}
+.brand b{font-family:var(--serif);font-size:1.15rem;letter-spacing:.14em;display:block;line-height:1.1}
+.brand small{font-size:.6rem;letter-spacing:.38em;color:var(--muted);text-transform:uppercase}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.nav ul a{opacity:.85;transition:.25s}.nav ul a:hover{color:var(--gold-hi);opacity:1}
+.nav .btn{padding:12px 20px}
+.burger{display:none;background:none;border:0;color:var(--gold);width:44px;height:44px;cursor:pointer}
+
+/* ---------- hero video ---------- */
+.hero{height:100vh;height:100svh;min-height:560px;padding:0;overflow:hidden;background:#000}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 62%,rgba(0,0,0,.85) 100%);pointer-events:none}
+.hero-copy{position:absolute;z-index:2;left:0;right:0;bottom:44px}
+.hero-copy .wrap{max-width:1400px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.hero h1{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;margin-top:10px}
+.hero .actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.hero-ctrl{margin-right:76px;display:flex;align-items:center;gap:18px;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.play{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(0,0,0,.35);color:var(--gold-hi);display:grid;place-items:center;cursor:pointer}
+.play:hover{background:var(--gold);color:#000}
+.progress{position:absolute;z-index:3;left:0;bottom:0;height:2px;background:var(--gold-grad);width:0}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);background:var(--ink);overflow:hidden;padding:20px 0}
+.marquee div{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite;font-family:var(--serif);font-size:1.35rem;white-space:nowrap}
+.marquee span{color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- services ---------- */
+.grid-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.services{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.card{grid-column:span 2;background:var(--panel);border:1px solid var(--line);position:relative;overflow:hidden;transition:.4s}
+.card.wide{grid-column:span 3}
+.card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.card .img{aspect-ratio:16/10;overflow:hidden;background:#000}
+.card .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .img img{transform:scale(1.06)}
+.card .body{padding:26px 26px 30px}
+.card .num{font:600 .7rem var(--sans);letter-spacing:.3em;color:var(--gold)}
+.card h3{font-family:var(--serif);font-size:1.6rem;margin:6px 0 8px}
+.card p{color:var(--muted);font-size:.95rem}
+.card .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.card .tags span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);padding:5px 10px;color:var(--gold-hi)}
+.brand-card .img{display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#2a2010,#0b0906 70%)}
+.brand-card .img img{width:auto;height:82%;object-fit:contain}
+
+/* ---------- sizes ---------- */
+.sizes{background:var(--ink);border-block:1px solid var(--line)}
+.sizes-grid{display:grid;grid-template-columns:5fr 7fr;gap:60px;align-items:center}
+.size-tabs{display:flex;gap:8px;margin:30px 0 28px;flex-wrap:wrap}
+.size-tabs button{font:600 1rem var(--sans);letter-spacing:.1em;color:var(--text);background:transparent;border:1px solid var(--line);width:64px;height:52px;cursor:pointer;transition:.25s}
+.size-tabs button:hover{border-color:var(--gold)}
+.size-tabs button[aria-pressed=true]{background:var(--gold-grad);color:#15110a;border-color:transparent}
+.size-big{font-family:var(--serif);font-weight:700;font-size:clamp(5rem,11vw,8.5rem);line-height:.9}
+.spec{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.spec div{background:var(--ink);padding:16px}
+.spec small{display:block;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+.spec b{font-weight:500;font-size:1rem}
+.ideal{margin-top:18px;color:var(--muted)}
+.ideal b{color:var(--gold-hi);font-weight:500}
+.diagram{position:relative;aspect-ratio:1189/841;width:100%}
+.diagram .frame{position:absolute;left:0;bottom:0;border:1px dashed rgba(212,175,85,.45)}
+.diagram .frame i{position:absolute;right:8px;top:4px;font:600 .7rem var(--sans);letter-spacing:.15em;font-style:normal;color:var(--gold)}
+.diagram .fill{position:absolute;left:0;bottom:0;background:url(assets/img/wedding.jpg) center/cover;border:2px solid var(--gold);box-shadow:0 0 50px rgba(212,175,85,.3);transition:width .7s cubic-bezier(.6,0,.2,1),height .7s cubic-bezier(.6,0,.2,1)}
+
+/* ---------- gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:18px}
+.gallery .w2{grid-column:span 2}.gallery .w4{grid-column:span 4}
+.gallery figure{position:relative;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#000}
+.gallery img{width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:transform .8s,opacity .4s}
+.gallery figure:hover img{transform:scale(1.05);opacity:.85}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-hi);opacity:0;transform:translateY(8px);transition:.35s}
+.gallery figure:hover figcaption{opacity:1;transform:none}
+.note{margin-top:14px;font-size:.8rem;color:var(--muted)}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;place-items:center;padding:24px;cursor:zoom-out}
+.lightbox.open{display:grid}
+.lightbox img{max-height:88vh;border:10px solid #f7f4ee;box-shadow:0 30px 80px #000}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:50px}
+.step{padding:34px 26px 10px 0;position:relative}
+.step::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.step b{font-family:var(--serif);font-size:3rem;line-height:1;display:block;margin-bottom:14px}
+.step h4{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* ---------- quote ---------- */
+.quote{background:radial-gradient(ellipse at 20% 0%,#261d0c 0%,var(--black) 55%)}
+.quote-grid{display:grid;grid-template-columns:5fr 7fr;gap:60px}
+.contact-list{list-style:none;margin-top:34px;display:grid;gap:18px}
+.contact-list li{display:flex;gap:16px;align-items:flex-start}
+.contact-list svg{width:20px;flex:none;margin-top:4px;color:var(--gold)}
+.contact-list small{display:block;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+form{background:var(--panel);border:1px solid var(--line);padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+input,select,textarea{width:100%;background:var(--black);border:1px solid var(--line);color:var(--text);font:400 .95rem var(--sans);padding:14px;outline:none;transition:.25s;border-radius:0}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-content:center;width:100%;border:0}
+
+/* prices */
+.prices{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.price{background:var(--panel);border:1px solid var(--line);padding:34px 30px;display:flex;flex-direction:column}
+.price.feat{border-color:var(--gold);box-shadow:0 20px 60px rgba(212,175,85,.08)}
+.price h3{font-family:var(--serif);font-size:1.7rem}
+.price .sub{color:var(--muted);font-size:.9rem;margin:4px 0 22px}
+.price ul{list-style:none;margin-bottom:28px;flex:1}
+.price li{display:flex;justify-content:space-between;align-items:baseline;padding:13px 0;border-bottom:1px dashed var(--line)}
+.price li span{font-weight:600;letter-spacing:.12em}
+.price li b{font-weight:600;font-size:1.25rem;color:var(--gold-hi)}
+.price .from{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+.price .btn{justify-content:center}
+.price p.big{font-family:var(--serif);font-size:1.25rem;line-height:1.5;flex:1;margin-bottom:28px}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+footer .logo{height:110px;width:auto}
+/* shop */
+[hidden]{display:none!important}
+.sizes-pick{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:16px}
+.sizes-pick button{background:transparent;border:1px solid var(--line);color:var(--text);padding:10px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-family:var(--sans);transition:.2s}
+.sizes-pick button:hover{border-color:var(--gold)}
+.sizes-pick b{font-weight:600;letter-spacing:.08em}
+.sizes-pick span{font-size:.78rem;color:var(--gold-hi)}
+.sizes-pick button[aria-pressed=true]{background:var(--gold-grad);color:#15110a;border-color:transparent}
+.sizes-pick button[aria-pressed=true] span{color:#15110a}
+.buy{display:flex;gap:10px}
+.qty{display:flex;border:1px solid var(--line);flex:none}
+.qty button{width:38px;background:none;border:0;color:var(--gold-hi);font-size:1.15rem;cursor:pointer}
+.qty input{width:42px;text-align:center;border:0;background:transparent;padding:0;-moz-appearance:textfield}
+.qty input::-webkit-inner-spin-button{-webkit-appearance:none}
+.buy .btn{flex:1;justify-content:center;border:0;padding-inline:12px}
+.added{font-size:.8rem;color:var(--gold-hi);min-height:1.3em;margin-top:10px}
+.pay-tag{display:inline-block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--gold);color:var(--gold-hi);margin-bottom:10px;align-self:flex-start}
+.order{background:var(--ink);border-block:1px solid var(--line)}
+.order-grid{display:grid;grid-template-columns:6fr 5fr;gap:50px;align-items:start}
+.cart{list-style:none;border-top:1px solid var(--line);margin-top:26px}
+.cart li{display:grid;grid-template-columns:1fr auto auto auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.cart .nm b{display:block;font-weight:600;letter-spacing:.04em}
+.cart .nm small{color:var(--muted)}
+.cart .line{font-weight:600;color:var(--gold-hi);min-width:72px;text-align:right}
+.cart .rm{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1.3rem;line-height:1;padding:4px}
+.cart .rm:hover{color:var(--gold-hi)}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0 6px;font-family:var(--serif);font-size:1.7rem}
+.empty{margin-top:26px;padding:34px 20px;border:1px dashed var(--line);color:var(--muted);text-align:center}
+.after{margin-top:26px;display:grid;gap:12px;list-style:none;counter-reset:a}
+.after li{display:flex;gap:14px;align-items:flex-start;color:var(--muted);font-size:.93rem}
+.after li::before{counter-increment:a;content:counter(a);flex:none;width:28px;height:28px;border:1px solid var(--gold);color:var(--gold-hi);display:grid;place-items:center;font-weight:600;font-size:.8rem}
+.after b{color:var(--text);font-weight:500}
+.pay-note{grid-column:1/-1;font-size:.78rem;color:var(--muted);text-align:center}
+.btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+.size-add{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.size-add .btn{padding:13px 18px}
+.modal{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.86);display:grid;place-items:center;padding:20px}
+.modal .box{background:var(--panel);border:1px solid var(--gold);max-width:520px;width:100%;padding:36px 30px;text-align:center}
+.modal h3{font-family:var(--serif);font-size:2rem;margin:10px 0}
+.modal p{color:var(--muted);margin-bottom:10px}
+.modal .ord{font-weight:600;font-size:1.3rem;color:var(--gold-hi);letter-spacing:.08em;margin:14px 0}
+.modal .btns{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.modal .btns .btn{justify-content:center}
+.ship{border:0;display:grid;gap:8px;padding:0;margin:0}
+.ship legend{display:block;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+label.opt{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);padding:14px;cursor:pointer;text-transform:none;letter-spacing:0;font-size:.95rem;color:var(--text);margin:0;transition:.2s}
+label.opt:hover{border-color:var(--gold)}
+label.opt:has(input:checked){border-color:var(--gold);background:rgba(212,175,85,.07)}
+.opt input{accent-color:#d4af55;width:auto;margin:0}
+.opt b{font-weight:600}
+.opt small{display:block;color:var(--muted);font-size:.8rem}
+.opt em{font-style:normal;font-weight:600;color:var(--gold-hi);white-space:nowrap}
+.addr{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sums{margin-top:8px}
+.sums div{display:flex;justify-content:space-between;padding:6px 0;color:var(--muted)}
+.review .box{text-align:left;max-width:560px;max-height:90vh;overflow:auto}
+.review h3{text-align:left}
+.rv{border-top:1px solid var(--line);margin-top:14px}
+.rv div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rv .tot{font-family:var(--serif);font-size:1.5rem;border-bottom:0}
+.rv-to{margin-top:16px;padding:14px;border:1px solid var(--line);font-size:.92rem}
+.rv-to small{display:block;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.review .btns{flex-direction:row}
+.review .btns .btn{flex:1}
+@media (max-width:600px){.addr{grid-template-columns:1fr}.review .btns{flex-direction:column-reverse}}
+.track-grid{display:grid;grid-template-columns:5fr 6fr;gap:60px;align-items:start}
+form.track-form{background:none;border:0;padding:0;display:flex;gap:10px;margin-top:26px}
+.track-form input{flex:1;min-width:0;text-transform:uppercase;letter-spacing:.12em;font-weight:500}
+form.track-form .btn{border:0;flex:none;width:auto}
+.track-hint{margin-top:12px;font-size:.82rem;color:var(--muted)}
+.track-hint button{background:none;border:0;color:var(--gold-hi);text-decoration:underline;cursor:pointer;font:inherit}
+.status-card{background:var(--panel);border:1px solid var(--line);padding:30px}
+.status-card.empty-state{color:var(--muted);text-align:center;padding:60px 30px;border-style:dashed}
+.status-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.status-head h3{font-family:var(--serif);font-size:1.5rem}
+.pill{display:inline-block;padding:6px 12px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;background:var(--gold-grad);color:#15110a;font-weight:600}
+.pill.off{background:none;border:1px solid var(--line);color:var(--muted)}
+.timeline{list-style:none;margin:26px 0 22px}
+.timeline li{position:relative;padding:0 0 22px 38px;color:var(--muted)}
+.timeline li::before{content:"";position:absolute;left:0;top:2px;width:18px;height:18px;border:1px solid var(--line);border-radius:50%;background:var(--black);box-sizing:border-box}
+.timeline li::after{content:"";position:absolute;left:9px;top:22px;bottom:2px;width:1px;background:var(--line)}
+.timeline li:last-child{padding-bottom:0}.timeline li:last-child::after{display:none}
+.timeline li.done{color:var(--text)}
+.timeline li.done::before{background:var(--gold);border-color:var(--gold)}
+.timeline li.done::after{background:var(--gold)}
+.timeline li.now{color:var(--gold-hi);font-weight:500}
+.timeline li.now::before{border:2px solid var(--gold);box-shadow:0 0 0 5px rgba(212,175,85,.18)}
+.timeline small{display:block;font-size:.8rem;color:var(--muted);font-weight:300}
+.meta{display:grid;gap:6px;font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+.meta b{color:var(--text);font-weight:500}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:110;background:var(--panel);border:1px solid var(--gold);padding:12px 20px;font-size:.85rem;color:var(--gold-hi)}
+footer{border-top:1px solid var(--line);padding:50px 0 34px;background:#070605}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer p{font-size:.8rem;color:var(--muted)}
+footer em{font-family:var(--serif);font-size:1.2rem}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .nav ul,.nav .btn{display:none}
+  .nav .cart-btn{display:inline-flex;padding:10px 12px;font-size:.66rem;margin-left:auto;margin-right:6px}
+  .order-grid,.track-grid{grid-template-columns:1fr;gap:40px}
+  .burger{display:block}
+  .nav.open{background:rgba(10,9,7,.97)}
+  .nav.open ul{display:flex;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:0;background:rgba(10,9,7,.97);border-bottom:1px solid var(--line)}
+  .nav.open ul a{display:block;padding:18px 24px;border-top:1px solid var(--line)}
+  .services{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:span 1}
+  .sizes-grid,.quote-grid{grid-template-columns:1fr;gap:40px}
+  .steps{grid-template-columns:1fr 1fr}
+  .prices{grid-template-columns:1fr}
+  .sizes-pick span{font-size:.7rem}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.gallery .w2,.gallery .w4{grid-column:span 2}
+  section{padding:84px 0}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .services{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  form{grid-template-columns:1fr;padding:22px}
+  .hero-ctrl span{display:none}
+  .hero .btn{padding:13px 18px}
+}
+@media (max-aspect-ratio:1/1){.hero video{object-fit:contain;object-position:center 38%}}
+@media (prefers-reduced-motion:reduce){.marquee div{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Wise Everlasting home">
+      <img src="assets/img/logo-owl.png" alt="">
+      <span><b class="gold-text">WISE EVERLASTING</b><small>Printing &amp; Branding</small></span>
+    </a>
+    <ul id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#prices">Prices</a></li>
+      <li><a href="#sizes">Sizes</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#quote">Custom orders</a></li>
+      <li><a href="#track">Track order</a></li>
+    </ul>
+    <a class="btn btn-gold cart-btn" href="#order">Your order · <span id="cartCount">0</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===== LANDING: SHOWREEL VIDEO ===== -->
+<section class="hero" id="top">
+  <video id="reel" autoplay muted loop playsinline preload="auto" poster="assets/img/poster.jpg">
+    <source src="assets/wise-everlasting-showreel.mp4" type="video/mp4">
+  </video>
+  <div class="hero-copy">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Photo Prints · Canvas · Mugs</div>
+        <h1>Where <span class="gold-text">quality</span> meets <span class="gold-text">creativity</span>.</h1>
+        <div class="actions">
+          <a class="btn btn-gold" href="#prices">Order &amp; pay online</a>
+          <a class="btn btn-ghost" href="#services">Explore services</a>
+        </div>
+      </div>
+      <div class="hero-ctrl">
+        <span>Showreel</span>
+        <button class="play" id="playBtn" aria-label="Pause showreel">
+          <svg id="playIcon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div>
+    <p>Photo Prints <span>✦</span></p><p>A4 · A3 · A2 · A1 · A0 <span>✦</span></p><p>Canvas Prints <span>✦</span></p><p>Custom Mugs <span>✦</span></p><p>Portraits from R60 <span>✦</span></p><p>Canvas from R150 <span>✦</span></p><p>Branding <span>✦</span></p><p><em>Where quality meets creativity</em> <span>✦</span></p>
+    <p>Photo Prints <span>✦</span></p><p>A4 · A3 · A2 · A1 · A0 <span>✦</span></p><p>Canvas Prints <span>✦</span></p><p>Custom Mugs <span>✦</span></p><p>Portraits from R60 <span>✦</span></p><p>Canvas from R150 <span>✦</span></p><p>Branding <span>✦</span></p><p><em>Where quality meets creativity</em> <span>✦</span></p>
+  </div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="wrap">
+    <div class="grid-head reveal">
+      <div>
+        <div class="eyebrow">What we do</div>
+        <h2>Your moments, <span class="gold-text">printed to last.</span></h2>
+      </div>
+      <p class="lead">From a single photo to a wall-sized statement piece, we print, enlarge and finish your images with care — plus branded mugs and merchandise for gifts and businesses.</p>
+    </div>
+    <div class="services">
+      <article class="card wide reveal">
+        <div class="img"><img src="assets/img/still-prints.jpg" alt="Assorted glossy photo prints scattered on a dark table" loading="lazy"></div>
+        <div class="body"><div class="num">01</div><h3>Photo Prints</h3>
+          <p>Crisp, colour-rich prints of your favourite photos — family, weddings, travel, events and more.</p>
+          <div class="tags"><span>Glossy</span><span>Matte</span><span>Bulk orders</span></div></div>
+      </article>
+      <article class="card wide reveal">
+        <div class="img"><img src="assets/img/still-sizes.jpg" alt="A photo enlarged inside A-series paper size outlines" loading="lazy"></div>
+        <div class="body"><div class="num">02</div><h3>Enlargements</h3>
+          <p>Take a small photo big. We enlarge your images to poster and display sizes from A4 right up to A0.</p>
+          <div class="tags"><span>A4</span><span>A3</span><span>A2</span><span>A1</span><span>A0</span></div></div>
+      </article>
+      <article class="card reveal">
+        <div class="img"><img src="assets/img/still-canvas.jpg" alt="Canvas prints hanging on a gallery wall" loading="lazy"></div>
+        <div class="body"><div class="num">03</div><h3>Canvas Prints</h3>
+          <p>Gallery-wrapped canvases that turn your photos into artwork, ready to hang at home or in the office.</p></div>
+      </article>
+      <article class="card reveal">
+        <div class="img"><img src="assets/img/still-mugs.jpg" alt="Three custom printed mugs including a black and gold branded mug" loading="lazy"></div>
+        <div class="body"><div class="num">04</div><h3>Custom Mugs</h3>
+          <p>Photos, names, logos and designs on mugs — perfect for gifts, birthdays and corporate giveaways.</p></div>
+      </article>
+      <article class="card brand-card reveal">
+        <div class="img"><img src="assets/img/logo-full.png" alt="Wise Everlasting logo" loading="lazy"></div>
+        <div class="body"><div class="num">05</div><h3>Branding &amp; Event Boards</h3>
+          <p>Logo printing on mugs and prints, plus custom welcome boards for birthdays, weddings and corporate events.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICES / SHOP ===== -->
+<section id="prices">
+  <div class="wrap">
+    <div class="grid-head reveal">
+      <div><div class="eyebrow">Prices &amp; ordering</div><h2>Order and <span class="gold-text">pay online.</span></h2></div>
+      <p class="lead">Portrait and canvas prints have fixed prices, so you can order and pay right here.</p>
+    </div>
+    <div class="prices">
+      <div class="price shop reveal" data-product="Portrait print">
+        <span class="pay-tag">Pay online</span><h3>Portrait prints</h3><p class="sub">Your photos enlarged and printed</p>
+        <div class="sizes-pick" role="group" aria-label="Portrait print size"><button type="button" data-size="A4" data-price="60"><b>A4</b><span>R60</span></button><button type="button" data-size="A3" data-price="100"><b>A3</b><span>R100</span></button><button type="button" data-size="A2" data-price="150"><b>A2</b><span>R150</span></button><button type="button" data-size="A1" data-price="200"><b>A1</b><span>R200</span></button><button type="button" data-size="A0" data-price="350"><b>A0</b><span>R350</span></button></div>
+        <div class="buy">
+          <div class="qty"><button type="button" class="minus" aria-label="Fewer">−</button><input type="number" min="1" max="99" value="1" aria-label="Quantity"><button type="button" class="plus" aria-label="More">+</button></div>
+          <button type="button" class="btn btn-gold add">Add to order</button>
+        </div>
+        <p class="added" aria-live="polite"></p>
+      </div>
+      <div class="price shop feat reveal" data-product="Canvas print">
+        <span class="pay-tag">Pay online</span><h3>Canvas prints</h3><p class="sub">Stretched on a wooden frame, ready to hang</p>
+        <div class="sizes-pick" role="group" aria-label="Canvas print size"><button type="button" data-size="A4" data-price="150"><b>A4</b><span>R150</span></button><button type="button" data-size="A3" data-price="250"><b>A3</b><span>R250</span></button><button type="button" data-size="A2" data-price="350"><b>A2</b><span>R350</span></button><button type="button" data-size="A1" data-price="600"><b>A1</b><span>R600</span></button><button type="button" data-size="A0" data-price="950"><b>A0</b><span>R950</span></button></div>
+        <div class="buy">
+          <div class="qty"><button type="button" class="minus" aria-label="Fewer">−</button><input type="number" min="1" max="99" value="1" aria-label="Quantity"><button type="button" class="plus" aria-label="More">+</button></div>
+          <button type="button" class="btn btn-gold add">Add to order</button>
+        </div>
+        <p class="added" aria-live="polite"></p>
+      </div>
+      <div class="price reveal">
+        <span class="pay-tag">Order &amp; pay on WhatsApp</span><h3>Mugs, Branding &amp; Event Boards</h3><p class="sub">Priced per design</p>
+        <p class="big">Photo mugs, logo mugs, welcome boards and branded items.</p>
+        <a class="btn btn-ghost" href="#quote">Place a custom order</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ORDER / CHECKOUT ===== -->
+<section class="order" id="order">
+  <div class="wrap order-grid">
+    <div class="reveal">
+      <div class="eyebrow">Your order</div>
+      <h2>Check <span class="gold-text">out.</span></h2>
+      <div class="empty" id="cartEmpty">Your order is empty. Choose a portrait or canvas size above and tap <b>Add to order</b>.</div>
+      <ul class="cart" id="cartItems"></ul>
+      <div id="cartTotalRow" hidden>
+        <div class="sums"><div><span>Prints</span><span id="cartSub">R0</span></div><div><span id="shipLabel">Delivery</span><span id="shipFee">R0</span></div></div>
+        <div class="total"><span>Total</span><span class="gold-text" id="cartTotal">R0</span></div>
+      </div>
+      <ol class="after">
+        <li><span><b>Pay online</b> by card or instant EFT through PayFast.</span></li>
+        <li><span><b>Send your photo on WhatsApp</b> with your order number.</span></li>
+        <li><span><b>We print it</b> and deliver it, or you collect.</span></li>
+      </ol>
+    </div>
+    <form id="checkout" class="reveal" novalidate>
+      <div><label for="c-name">First name</label><input id="c-name" name="first" required autocomplete="given-name"></div>
+      <div><label for="c-last">Surname</label><input id="c-last" name="last" required autocomplete="family-name"></div>
+      <div><label for="c-phone">WhatsApp number</label><input id="c-phone" name="phone" type="tel" required autocomplete="tel" placeholder="073 000 0000"></div>
+      <div><label for="c-email">Email (for your receipt)</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+      <fieldset class="full ship" id="ship"><legend>Delivery</legend></fieldset>
+      <div class="full" id="pepFields" hidden><label for="c-pep">Your closest PEP store</label><input id="c-pep" name="pep" placeholder="E.g. PEP Soweto Maponya Mall, or the store code"></div>
+      <div class="full addr" id="doorFields" hidden>
+        <div style="grid-column:1/-1"><label for="c-street">Street address</label><input id="c-street" name="street" autocomplete="street-address" placeholder="House number and street"></div>
+        <div><label for="c-suburb">Suburb</label><input id="c-suburb" name="suburb" autocomplete="address-level3"></div>
+        <div><label for="c-city">City / town</label><input id="c-city" name="city" autocomplete="address-level2"></div>
+        <div><label for="c-code">Postal code</label><input id="c-code" name="code" inputmode="numeric" autocomplete="postal-code"></div>
+        <div><label for="c-prov">Province</label><select id="c-prov" name="prov"><option>Gauteng</option><option>KwaZulu-Natal</option><option>Western Cape</option><option>Eastern Cape</option><option>Free State</option><option>Limpopo</option><option>Mpumalanga</option><option>North West</option><option>Northern Cape</option></select></div>
+      </div>
+      <div class="full"><label for="c-notes">Notes (optional)</label><textarea id="c-notes" name="notes" maxlength="250" placeholder="E.g. needed by Saturday, black-and-white please"></textarea></div>
+      <p class="added full" id="checkoutMsg" aria-live="polite"></p>
+      <div class="full"><button class="btn btn-gold" type="submit" id="payBtn" style="width:100%;justify-content:center;border:0">Review order</button></div>
+      <p class="pay-note">Secure payment by PayFast · Card · Instant EFT · Mobile wallets</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== SIZES ===== -->
+<section class="sizes" id="sizes">
+  <div class="wrap sizes-grid">
+    <div class="reveal">
+      <div class="eyebrow">Enlargement sizes</div>
+      <h2>Pick your <span class="gold-text">size.</span></h2>
+      <p class="lead">Tap a size to see how big your print will be.</p>
+      <div class="size-tabs" role="group" aria-label="Paper sizes" id="tabs"></div>
+      <div class="size-big gold-text" id="sizeName">A3</div>
+      <div class="spec">
+        <div><small>Size (mm)</small><b id="mm"></b></div>
+        <div><small>Inches</small><b id="in"></b></div>
+        <div><small>Portrait print</small><b class="gold-text" id="pp"></b></div>
+        <div><small>Canvas print</small><b class="gold-text" id="cp"></b></div>
+      </div>
+      <p class="ideal">Ideal for: <b id="ideal"></b></p>
+      <div class="size-add"><button type="button" class="btn btn-gold" id="addP">Add portrait</button><button type="button" class="btn btn-ghost" id="addC">Add canvas</button></div>
+    </div>
+    <div class="reveal"><div class="diagram" id="diagram"><div class="fill" id="fill"></div></div></div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="work">
+  <div class="wrap">
+    <div class="grid-head reveal">
+      <div><div class="eyebrow">Our work</div><h2>A gallery of <span class="gold-text">everlasting</span> moments.</h2></div>
+      <a class="btn btn-ghost" href="#quote">Print your photos</a>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure class="reveal w2"><img src="assets/img/wedding.jpg" alt="Bride and groom releasing balloons at their wedding" loading="lazy"><figcaption>A1 Canvas · Wedding</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/portrait-studio.jpg" alt="Studio portrait of a woman in a patterned top" loading="lazy"><figcaption>A2 Portrait</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/child.jpg" alt="Smiling little girl with a yellow bow" loading="lazy"><figcaption>A3 Portrait</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/portrait-smile.jpg" alt="Smiling woman in a red top" loading="lazy"><figcaption>A2 Portrait</figcaption></figure>
+      <figure class="reveal w2"><img src="assets/img/family-dad.jpg" alt="Father carrying his two children" loading="lazy"><figcaption>A1 Family print</figcaption></figure>
+      <figure class="reveal"><img src="assets/img/portrait-man.jpg" alt="Portrait of a smiling man" loading="lazy"><figcaption>A3 Portrait</figcaption></figure>
+      <figure class="reveal w4"><img style="object-position:center 72%" src="assets/img/family-beach.jpg" alt="Family holding hands on the beach at sunset" loading="lazy"><figcaption>A0 Display print</figcaption></figure>
+    </div>
+    <p class="note">Sample photos from Unsplash. Replace them with photos of your own prints in <code>assets/img/</code>.</p>
+  </div>
+</section>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<!-- ===== QUOTE ===== -->
+<section class="quote" id="quote">
+  <div class="wrap quote-grid">
+    <div class="reveal">
+      <div class="eyebrow">Custom orders</div>
+      <h2>Mugs, branding &amp; <span class="gold-text">event boards.</span></h2>
+      <p class="lead">Prices depend on your design. Send this form, we confirm the price on WhatsApp and you pay there.</p>
+    </div>
+    <form id="quoteForm" class="reveal">
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+      <div><label for="f-product">Product</label>
+        <select id="f-product" name="product"><option>Photo mug</option><option>Logo / branded mugs</option><option>Event / welcome board</option><option>Branding / logo printing</option><option>Something else</option></select></div>
+      <div><label for="f-size">Size</label>
+        <select id="f-size" name="size"><option>Not sure / not needed</option><option>A4</option><option>A3</option><option>A2</option><option>A1</option><option>A0</option></select></div>
+      <div class="full"><label for="f-qty">Quantity</label><input id="f-qty" name="qty" type="number" min="1" value="1"></div>
+      <div class="full"><label for="f-msg">Tell us more</label><textarea id="f-msg" name="msg" placeholder="E.g. 10 black mugs with our company logo, or an A1 welcome board for a 40th birthday on Saturday"></textarea></div>
+      <div class="full"><a class="btn btn-gold" id="waSend" href="https://wa.me/27730728345" target="_blank" rel="noopener">Send order on WhatsApp</a></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== TRACK ORDER ===== -->
+<section id="track" class="order">
+  <div class="wrap track-grid">
+    <div class="reveal">
+      <div class="eyebrow">Track your order</div>
+      <h2>Where's my <span class="gold-text">order?</span></h2>
+      <p class="lead">Enter the order number you got after paying. It starts with WE-.</p>
+      <form class="track-form" id="trackForm">
+        <input aria-label="Order number" id="t-ref" name="ref" placeholder="WE-261201-AB12CD" autocomplete="off" required>
+        <button class="btn btn-gold" type="submit">Check status</button>
+      </form>
+      <p class="track-hint" id="trackHint"></p>
+    </div>
+    <div class="reveal" id="trackResult" aria-live="polite">
+      <div class="status-card empty-state">Your order's progress will show here.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#top"><img class="logo" src="assets/img/logo-full.png" alt="Wise Everlasting Printing &amp; Branding — Where Quality Meets Creativity"></a>
+    <p>© <span id="yr"></span> Wise Everlasting Printing &amp; Branding</p>
+  </div>
+</footer>
+
+<div class="modal" id="paidModal" hidden role="dialog" aria-modal="true" aria-labelledby="paidTitle">
+  <div class="box">
+    <div class="eyebrow" style="justify-content:center">Payment complete</div>
+    <h3 id="paidTitle" class="gold-text">Thank you!</h3>
+    <p>Your payment went through. Now send us your photo on WhatsApp so we can start printing.</p>
+    <div class="ord" id="paidOrder"></div>
+    <p id="paidSummary"></p>
+    <p>Keep your order number. You can check its progress under <b>Track order</b>.</p>
+    <div class="btns">
+      <a class="btn btn-gold" id="paidWa" href="https://wa.me/27730728345" target="_blank" rel="noopener">Send my photo on WhatsApp</a>
+      <button type="button" class="btn btn-ghost" id="paidClose">Close</button>
+    </div>
+  </div>
+</div>
+<div class="modal review" id="reviewModal" hidden role="dialog" aria-modal="true" aria-labelledby="rvTitle">
+  <div class="box">
+    <div class="eyebrow">Step 2 of 2</div>
+    <h3 id="rvTitle" class="gold-text">Check your order</h3>
+    <div class="rv" id="rvItems"></div>
+    <div class="rv-to"><small id="rvShipTitle">Delivery to</small><span id="rvShipTo"></span></div>
+    <div class="rv-to"><small>Contact</small><span id="rvContact"></span></div>
+    <div class="btns"><button type="button" class="btn btn-ghost" id="rvEdit">Edit</button><button type="button" class="btn btn-gold" id="rvPay">Pay now</button></div>
+    <p class="pay-note" style="margin-top:14px">You'll be taken to PayFast to pay securely.</p>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<a class="wa-float" href="https://wa.me/27730728345" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+/* ---- settings: put the real WhatsApp number here (international format, digits only) ---- */
+const WHATSAPP_NUMBER = "27730728345";
+
+/* PayFast settings. While SANDBOX is true, payments are tests and no money moves.
+   To go live: set SANDBOX to false and put the business's own Merchant ID and Merchant Key
+   (PayFast dashboard > Settings > Developer settings). */
+const PAYFAST = { SANDBOX: true, merchant_id: "10000100", merchant_key: "46f0cd694581a" };
+
+/* Order tracking. Paste the Google Apps Script web app URL here (see order-tracking/SETUP.md).
+   While it's empty the site runs in demo mode: tracking only knows orders placed in this browser,
+   plus the example order WE-DEMO01. */
+const ORDERS_API = "";
+
+/* Delivery options and fees in rand. Change these to the business's real prices. */
+const DELIVERY = {
+  collect: { name: 'Collect from us', note: 'Free, ready when we message you', fee: 0 },
+  pep:     { name: 'PEP store (PAXI)', note: 'Collect at your closest PEP store', fee: 70 },
+  door:    { name: 'Door-to-door courier', note: 'Delivered to your address', fee: 150 },
+};
+
+const $ = s => document.querySelector(s);
+$('#yr').textContent = new Date().getFullYear();
+
+/* nav */
+const nav = $('#nav');
+addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), {passive:true});
+$('#burger').onclick = () => { const o = nav.classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
+document.querySelectorAll('#menu a').forEach(a => a.onclick = () => nav.classList.remove('open'));
+
+/* hero video */
+const v = $('#reel'), btn = $('#playBtn'), icon = $('#playIcon');
+const PAUSE = '<rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/>', PLAY = '<path d="M4 2l10 6-10 6z"/>';
+function sync(){ icon.innerHTML = v.paused ? PLAY : PAUSE; btn.setAttribute('aria-label', v.paused ? 'Play showreel' : 'Pause showreel'); }
+btn.onclick = () => { v.paused ? v.play() : v.pause(); };
+v.addEventListener('play', sync); v.addEventListener('pause', sync);
+v.addEventListener('timeupdate', () => { if (v.duration) $('#progress').style.width = (v.currentTime / v.duration * 100) + '%'; });
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+v.play().catch(sync);
+
+/* sizes */
+let pickIdx = 1;
+const SIZES = [
+  ['A4', 210, 297, '8.3 × 11.7', 'framed photos, certificates, desk displays', 'R60', 'R150'],
+  ['A3', 297, 420, '11.7 × 16.5', 'posters, wall photos, gifts', 'R100', 'R250'],
+  ['A2', 420, 594, '16.5 × 23.4', 'feature walls, event and welcome boards', 'R150', 'R350'],
+  ['A1', 594, 841, '23.4 × 33.1', 'statement pieces, lounges, offices', 'R200', 'R600'],
+  ['A0', 841, 1189, '33.1 × 46.8', 'life-size portraits, big events, displays', 'R350', 'R950'],
+];
+const dia = $('#diagram'), tabs = $('#tabs'), fill = $('#fill');
+SIZES.slice().reverse().forEach(([n, w, h]) => {
+  const f = document.createElement('div'); f.className = 'frame';
+  f.style.width = (h / 1189 * 100) + '%'; f.style.height = (w / 841 * 100) + '%';
+  f.innerHTML = `<i>${n}</i>`; dia.prepend(f);
+});
+function pick(i){
+  const [n, w, h, inch, ideal, pp, cp] = SIZES[i];
+  fill.style.width = (h / 1189 * 100) + '%'; fill.style.height = (w / 841 * 100) + '%';
+  $('#sizeName').textContent = n; $('#mm').textContent = `${w} × ${h}`; $('#pp').textContent = pp; $('#cp').textContent = cp;
+  $('#in').textContent = inch; $('#ideal').textContent = ideal;
+  tabs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', i === j));
+  pickIdx = i; if ($('#addP')) { $('#addP').textContent = `Add ${n} portrait · ${pp}`; $('#addC').textContent = `Add ${n} canvas · ${cp}`; }
+}
+SIZES.forEach(([n], i) => { const b = document.createElement('button'); b.textContent = n; b.onclick = () => pick(i); tabs.append(b); });
+pick(1);
+
+/* gallery lightbox */
+const lb = $('#lightbox');
+document.querySelectorAll('#gallery img').forEach(img => img.onclick = () => { lb.querySelector('img').src = img.src; lb.querySelector('img').alt = img.alt; lb.classList.add('open'); });
+lb.onclick = () => lb.classList.remove('open');
+addEventListener('keydown', e => e.key === 'Escape' && lb.classList.remove('open'));
+
+/* quote form -> WhatsApp */
+const form = $('#quoteForm'), waSend = $('#waSend');
+function buildMsg(){
+  const d = new FormData(form);
+  const msg = `Hello Wise Everlasting! I'd like to place a custom order.\n\nName: ${d.get('name')}\nPhone: ${d.get('phone')}\nProduct: ${d.get('product')}\nSize: ${d.get('size')}\nQuantity: ${d.get('qty')}\n\n${d.get('msg')}`;
+  waSend.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+}
+form.addEventListener('input', buildMsg); form.addEventListener('change', buildMsg); buildMsg();
+form.onsubmit = e => { e.preventDefault(); waSend.click(); };
+
+/* ---------- shop & cart ---------- */
+const store = { get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } },
+                set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+let cart = store.get('we-cart') || [];
+const money = n => 'R' + n.toLocaleString('en-ZA');
+function toast(t){ const el = $('#toast'); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 2600); }
+function addToCart(product, size, price, qty){
+  const id = product + '|' + size, item = cart.find(i => i.id === id);
+  if (item) item.qty = Math.min(99, item.qty + qty); else cart.push({id, product, size, price, qty});
+  saveCart(); toast(`Added ${qty} × ${size} ${product.toLowerCase()} to your order`);
+}
+function saveCart(){ store.set('we-cart', cart); renderCart(); }
+function cartSubtotal(){ return cart.reduce((t, i) => t + i.price * i.qty, 0); }
+function shipKey(){ const r = document.querySelector('input[name=ship]:checked'); return r ? r.value : 'collect'; }
+function shipFee(){ return DELIVERY[shipKey()].fee; }
+function cartTotal(){ return cartSubtotal() + (cart.length ? shipFee() : 0); }
+function cartSummary(){ return cart.map(i => `${i.qty}x ${i.size} ${i.product}`).join(', '); }
+function renderCart(){
+  const n = cart.reduce((t, i) => t + i.qty, 0);
+  $('#cartCount').textContent = n;
+  $('#cartEmpty').hidden = cart.length > 0; $('#cartTotalRow').hidden = !cart.length;
+  $('#cartItems').innerHTML = cart.map((i, k) => `<li>
+      <div class="nm"><b>${i.size} ${i.product}</b><small>${money(i.price)} each</small></div>
+      <div class="qty"><button type="button" data-k="${k}" data-d="-1" aria-label="Fewer">−</button><input value="${i.qty}" readonly aria-label="Quantity"><button type="button" data-k="${k}" data-d="1" aria-label="More">+</button></div>
+      <div class="line">${money(i.price * i.qty)}</div>
+      <button type="button" class="rm" data-rm="${k}" aria-label="Remove ${i.size} ${i.product}">×</button></li>`).join('');
+  $('#cartSub').textContent = money(cartSubtotal());
+  $('#shipLabel').textContent = DELIVERY[shipKey()].name; $('#shipFee').textContent = shipFee() ? money(shipFee()) : 'Free';
+  $('#cartTotal').textContent = money(cartTotal());
+  $('#payBtn').textContent = cart.length ? `Review order · ${money(cartTotal())}` : 'Review order';
+  $('#payBtn').setAttribute('aria-disabled', !cart.length);
+}
+$('#cartItems').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.rm !== undefined) cart.splice(+b.dataset.rm, 1);
+  else { const i = cart[+b.dataset.k]; i.qty = Math.max(1, Math.min(99, i.qty + +b.dataset.d)); }
+  saveCart();
+});
+document.querySelectorAll('.shop').forEach(card => {
+  const btns = card.querySelectorAll('.sizes-pick button'), q = card.querySelector('.qty input'), add = card.querySelector('.add'), msg = card.querySelector('.added');
+  let sel = btns[1];
+  const sync = () => { btns.forEach(b => b.setAttribute('aria-pressed', b === sel)); const qn = Math.max(1, Math.min(99, +q.value || 1)); q.value = qn; add.textContent = `Add · ${money(sel.dataset.price * qn)}`; };
+  btns.forEach(b => b.onclick = () => { sel = b; sync(); });
+  card.querySelector('.minus').onclick = () => { q.value = +q.value - 1; sync(); };
+  card.querySelector('.plus').onclick = () => { q.value = +q.value + 1; sync(); };
+  q.oninput = sync;
+  add.onclick = () => { addToCart(card.dataset.product, sel.dataset.size, +sel.dataset.price, +q.value);
+    msg.innerHTML = `Added. <a href="#order" style="text-decoration:underline">Go to checkout →</a>`; };
+  sync();
+});
+$('#addP').onclick = () => addToCart('Portrait print', SIZES[pickIdx][0], +SIZES[pickIdx][5].slice(1), 1);
+$('#addC').onclick = () => addToCart('Canvas print', SIZES[pickIdx][0], +SIZES[pickIdx][6].slice(1), 1);
+$('#ship').insertAdjacentHTML('beforeend', Object.entries(DELIVERY).map(([k, o], i) =>
+  `<label class="opt"><input type="radio" name="ship" value="${k}"${i ? '' : ' checked'}><span><b>${o.name}</b><small>${o.note}</small></span><em>${o.fee ? money(o.fee) : 'Free'}</em></label>`).join(''));
+function syncShip(){
+  const k = shipKey(), pep = k === 'pep', door = k === 'door';
+  $('#pepFields').hidden = !pep; $('#c-pep').required = pep;
+  $('#doorFields').hidden = !door; ['#c-street','#c-suburb','#c-city','#c-code'].forEach(id => $(id).required = door);
+  renderCart();
+}
+$('#ship').addEventListener('change', syncShip);
+syncShip();
+
+/* ---------- checkout -> PayFast ---------- */
+function shipTo(d){
+  const k = shipKey();
+  if (k === 'door') return `${d.get('street')}, ${d.get('suburb')}, ${d.get('city')}, ${d.get('code')}, ${d.get('prov')}`;
+  if (k === 'pep') return `PEP store: ${d.get('pep')}`;
+  return 'Collect from Wise Everlasting';
+}
+let pending = null;
+$('#checkout').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, d = new FormData(f), msg = $('#checkoutMsg');
+  if (!cart.length) { msg.textContent = 'Add a portrait or canvas print to your order first.'; return; }
+  if (!f.checkValidity()) { msg.textContent = 'Please fill in all the highlighted details.'; f.reportValidity(); return; }
+  msg.textContent = '';
+  const k = shipKey(), fee = shipFee();
+  pending = { d, k, fee, to: shipTo(d) };
+  $('#rvItems').innerHTML = cart.map(i => `<div><span>${i.qty} × ${i.size} ${i.product}</span><span>${money(i.price * i.qty)}</span></div>`).join('')
+    + `<div><span>${DELIVERY[k].name}</span><span>${fee ? money(fee) : 'Free'}</span></div>`
+    + `<div class="tot"><span>Total</span><span class="gold-text">${money(cartTotal())}</span></div>`;
+  $('#rvShipTitle').textContent = k === 'collect' ? 'Collection' : k === 'pep' ? 'Deliver to PEP store' : 'Deliver to';
+  $('#rvShipTo').textContent = pending.to;
+  $('#rvContact').textContent = `${d.get('first')} ${d.get('last')} · ${d.get('phone')} · ${d.get('email')}`;
+  $('#rvPay').textContent = `Pay ${money(cartTotal())} now`;
+  $('#reviewModal').hidden = false; $('#rvPay').focus();
+});
+$('#rvEdit').onclick = () => { $('#reviewModal').hidden = true; };
+$('#rvPay').onclick = async () => {
+  const { d, k, to } = pending;
+  const ref = 'WE-' + new Date().toISOString().slice(2,10).split('-').join('') + '-' + Math.random().toString(36).slice(2,8).toUpperCase().padEnd(6, 'X');
+  let cell = String(d.get('phone')).split('').filter(c => c >= '0' && c <= '9').join(''); if (cell.startsWith('27')) cell = '0' + cell.slice(2);
+  const base = location.href.split('#')[0];
+  const fields = {
+    merchant_id: PAYFAST.merchant_id, merchant_key: PAYFAST.merchant_key,
+    return_url: base + '#paid', cancel_url: base + '#cancelled',
+    name_first: d.get('first'), name_last: d.get('last'), email_address: d.get('email'),
+    m_payment_id: ref, amount: cartTotal().toFixed(2),
+    item_name: `Wise Everlasting order ${ref}`, item_description: (cartSummary() + ` + ${DELIVERY[k].name}`).slice(0, 255),
+    custom_str1: String(d.get('phone')).slice(0, 255), custom_str2: DELIVERY[k].name,
+    custom_str3: to.slice(0, 255), custom_str4: String(d.get('notes') || '').slice(0, 255)
+  };
+  if (cell.length === 10 && cell.startsWith('0')) fields.cell_number = cell;
+  const order = { ref, date: new Date().toISOString(), status: 'Awaiting payment', items: cartSummary(), total: cartTotal(),
+    shipKey: k, ship: DELIVERY[k].name, to, name: `${d.get('first')} ${d.get('last')}`, phone: String(d.get('phone')),
+    email: String(d.get('email')), notes: String(d.get('notes') || '') };
+  store.set('we-last-order', { ref, summary: cartSummary(), total: cartTotal(), ship: DELIVERY[k].name, to });
+  saveLocalOrder(order);
+  $('#rvPay').textContent = 'Saving your order…';
+  await saveRemoteOrder(order);
+  const pf = document.createElement('form');
+  pf.method = 'post'; pf.action = PAYFAST.SANDBOX ? 'https://sandbox.payfast.co.za/eng/process' : 'https://www.payfast.co.za/eng/process';
+  for (const [n, v] of Object.entries(fields)) { const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; pf.append(i); }
+  document.body.append(pf); pf.submit();
+};
+
+/* ---------- orders store + tracking ---------- */
+function localOrders(){ return store.get('we-orders') || {}; }
+function saveLocalOrder(o){ const all = localOrders(); all[o.ref] = { ...o, updated: o.date }; store.set('we-orders', all); }
+async function saveRemoteOrder(o){
+  if (!ORDERS_API) return;
+  const send = fetch(ORDERS_API, { method: 'POST', body: JSON.stringify(o), keepalive: true }).catch(() => {});
+  await Promise.race([send, new Promise(r => setTimeout(r, 4000))]);
+}
+const DEMO_ORDER = { ref: 'WE-DEMO01', status: 'Printing', items: '1x A1 Canvas print, 2x A3 Portrait print', shipKey: 'pep', ship: 'PEP store (PAXI)', date: new Date(Date.now() - 2 * 864e5).toISOString(), updated: new Date(Date.now() - 3 * 36e5).toISOString() };
+async function findOrder(ref){
+  if (ORDERS_API) {
+    const r = await fetch(`${ORDERS_API}?ref=${encodeURIComponent(ref)}`);
+    const j = await r.json(); return j.found ? j : null;
+  }
+  if (ref === DEMO_ORDER.ref) return DEMO_ORDER;
+  return localOrders()[ref] || null;
+}
+const STAGE = { 'Awaiting payment': 0, 'Paid': 1, 'Printing': 2, 'Ready for collection': 3, 'Sent to PEP store': 3, 'Out for delivery': 3, 'Completed': 4 };
+const fmtDate = iso => { try { return new Date(iso).toLocaleString('en-ZA', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } };
+function renderStatus(o){
+  const box = $('#trackResult');
+  if (!o) { box.innerHTML = `<div class="status-card empty-state">We couldn't find that order number. Check it and try again, or message us on WhatsApp.</div>`; return; }
+  const cancelled = o.status === 'Cancelled', n = STAGE[o.status] ?? 1;
+  const kind = o.shipKey || (/PEP/i.test(o.ship) ? 'pep' : /courier|door/i.test(o.ship) ? 'door' : 'collect');
+  const third = { collect: ['Ready for collection', 'Come and fetch it'], pep: ['Sent to your PEP store', 'You get an SMS when it arrives'], door: ['Out for delivery', 'The courier is on the way'] }[kind];
+  const steps = [['Paid', 'Payment received'], ['Printing', 'Your photo is being printed and finished'], third, ['Completed', kind === 'collect' ? 'Collected' : 'Delivered']];
+  box.innerHTML = `<div class="status-card">
+    <div class="status-head"><h3>Order ${o.ref}</h3><span class="pill${cancelled || n === 0 ? ' off' : ''}">${o.status}</span></div>
+    ${cancelled ? '<p class="lead" style="margin-top:18px">This order was cancelled. Message us on WhatsApp if you have questions.</p>' :
+      n === 0 ? '<p class="lead" style="margin-top:18px">We haven\'t received payment for this order yet. If you just paid, check again in a few minutes.</p>' :
+      `<ol class="timeline">${steps.map(([t, sub], i) => `<li class="${n > i + 1 || n === 4 ? 'done' : n === i + 1 ? 'now' : ''}">${t}<small>${sub}</small></li>`).join('')}</ol>`}
+    <div class="meta"><span>Items: <b>${o.items || ''}</b></span><span>Delivery: <b>${o.ship || ''}</b></span>${o.updated ? `<span>Last update: <b>${fmtDate(o.updated)}</b></span>` : ''}</div>
+  </div>`;
+}
+$('#trackForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const ref = $('#t-ref').value.trim().toUpperCase().split(' ').join('');
+  if (!ref) return;
+  $('#trackResult').innerHTML = '<div class="status-card empty-state">Checking…</div>';
+  try { renderStatus(await findOrder(ref)); }
+  catch (err) { $('#trackResult').innerHTML = '<div class="status-card empty-state">We couldn\'t check right now. Please try again in a moment.</div>'; }
+});
+if (!ORDERS_API) $('#trackHint').innerHTML = 'Example: <button type="button" id="demoRef">WE-DEMO01</button>';
+document.addEventListener('click', e => { if (e.target.id === 'demoRef') { $('#t-ref').value = 'WE-DEMO01'; $('#trackForm').requestSubmit(); } });
+
+/* ---------- back from PayFast ---------- */
+function afterPayment(){
+  if (location.hash === '#paid') {
+    const o = store.get('we-last-order');
+    $('#paidOrder').textContent = o ? `Order ${o.ref}` : '';
+    $('#paidSummary').textContent = o ? `${o.summary} · ${money(o.total)} paid` : '';
+    const txt = o ? `Hello Wise Everlasting! I've paid online for order ${o.ref} (${o.summary}, ${money(o.total)}). ${o.ship}: ${o.to}. Here is my photo:` : `Hello Wise Everlasting! I've paid online. Here is my photo:`;
+    $('#paidWa').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(txt)}`;
+    if (o) { const lo = localOrders(); if (lo[o.ref] && lo[o.ref].status === 'Awaiting payment') { lo[o.ref].status = 'Paid'; lo[o.ref].updated = new Date().toISOString(); store.set('we-orders', lo); } $('#t-ref').value = o.ref; }
+    $('#paidModal').hidden = false; cart = []; saveCart();
+  } else if (location.hash === '#cancelled') {
+    toast('Payment cancelled. Your order is still saved below.');
+    setTimeout(() => $('#order').scrollIntoView(), 300);
+  }
+}
+$('#paidClose').onclick = () => { $('#paidModal').hidden = true; history.replaceState(null, '', location.pathname); };
+afterPayment(); addEventListener('hashchange', afterPayment);
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

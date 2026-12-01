@@ -47,6 +47,8 @@ section{padding:120px 0;position:relative}
 .nav.scrolled{background:rgba(10,9,7,.88);backdrop-filter:blur(12px);border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:1400px}
 .brand{display:flex;align-items:center;gap:12px}
+.nav .brand{transition:opacity .4s}
+.nav:not(.scrolled):not(.open) .brand{opacity:0;pointer-events:none}
 .brand img{height:40px;width:auto}
 .brand b{font-family:var(--serif);font-size:1.15rem;letter-spacing:.14em;display:block;line-height:1.1}
 .brand small{font-size:.6rem;letter-spacing:.38em;color:var(--muted);text-transform:uppercase}
@@ -56,17 +58,16 @@ section{padding:120px 0;position:relative}
 .burger{display:none;background:none;border:0;color:var(--gold);width:44px;height:44px;cursor:pointer}
 
 /* ---------- hero video ---------- */
-.hero{height:100vh;height:100svh;min-height:560px;padding:0;overflow:hidden;background:#000}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 62%,rgba(0,0,0,.85) 100%);pointer-events:none}
-.hero-copy{position:absolute;z-index:2;left:0;right:0;bottom:44px}
-.hero-copy .wrap{max-width:1400px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.hero h1{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;margin-top:10px}
-.hero .actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
-.hero-ctrl{margin-right:76px;display:flex;align-items:center;gap:18px;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.hero{height:100vh;height:100svh;min-height:520px;padding:84px 0 0;overflow:hidden;background:#000;display:grid;grid-template-rows:minmax(0,1fr) auto}
+.hero video{width:100%;height:100%;min-height:0;object-fit:contain;background:#000}
+.hero-copy{position:relative;padding:20px 0 24px;border-top:1px solid var(--line);background:var(--black)}
+.hero-copy .wrap{max-width:1400px;display:flex;align-items:center;justify-content:space-between;gap:18px 24px;flex-wrap:wrap}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.25;margin-top:6px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-ctrl{display:flex;align-items:center;gap:18px;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
 .play{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(0,0,0,.35);color:var(--gold-hi);display:grid;place-items:center;cursor:pointer}
 .play:hover{background:var(--gold);color:#000}
-.progress{position:absolute;z-index:3;left:0;bottom:0;height:2px;background:var(--gold-grad);width:0}
+.progress{position:absolute;z-index:3;left:0;top:-1px;height:2px;background:var(--gold-grad);width:0}
 
 /* ---------- marquee ---------- */
 .marquee{border-block:1px solid var(--line);background:var(--ink);overflow:hidden;padding:20px 0}
@@ -162,6 +163,8 @@ form .btn{justify-content:center;width:100%;border:0}
 .price p.big{font-family:var(--serif);font-size:1.25rem;line-height:1.5;flex:1;margin-bottom:28px}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .25s}
 .wa-float:hover{transform:scale(1.08)}
+body:not(.scrolled) .wa-float{opacity:0;pointer-events:none;transform:translateY(20px)}
+.wa-float{transition:transform .25s,opacity .4s}
 .wa-float svg{width:30px;height:30px;fill:#fff}
 footer .logo{height:110px;width:auto}
 /* shop */
@@ -284,10 +287,12 @@ footer em{font-family:var(--serif);font-size:1.2rem}
   .services{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
   form{grid-template-columns:1fr;padding:22px}
-  .hero-ctrl span{display:none}
-  .hero .btn{padding:13px 18px}
+  .hero-ctrl{display:none}
+  .nav .brand span{display:none}
+  .hero .btn{padding:13px 16px}
+  .hero-copy .wrap{flex-direction:column;align-items:stretch}
+  .hero .actions .btn{flex:1;justify-content:center}
 }
-@media (max-aspect-ratio:1/1){.hero video{object-fit:contain;object-position:center 38%}}
 @media (prefers-reduced-motion:reduce){.marquee div{animation:none}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -324,22 +329,21 @@ footer em{font-family:var(--serif);font-size:1.2rem}
   <div class="hero-copy">
     <div class="wrap">
       <div>
-        <div class="eyebrow">Photo Prints · Canvas · Mugs</div>
-        <h1>Where <span class="gold-text">quality</span> meets <span class="gold-text">creativity</span>.</h1>
-        <div class="actions">
-          <a class="btn btn-gold" href="#prices">Order &amp; pay online</a>
-          <a class="btn btn-ghost" href="#services">Explore services</a>
+        <div class="eyebrow">Printing &amp; Branding</div>
+        <h1>Photo prints, canvas &amp; custom mugs <span class="gold-text">from R60</span></h1>
+      </div>
+      <div class="actions">
+        <a class="btn btn-gold" href="#prices">Order &amp; pay online</a>
+        <a class="btn btn-ghost" href="#services">Explore services</a>
+        <div class="hero-ctrl">
+          <button class="play" id="playBtn" aria-label="Pause showreel">
+            <svg id="playIcon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>
+          </button>
         </div>
       </div>
-      <div class="hero-ctrl">
-        <span>Showreel</span>
-        <button class="play" id="playBtn" aria-label="Pause showreel">
-          <svg id="playIcon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>
-        </button>
-      </div>
     </div>
+    <div class="progress" id="progress"></div>
   </div>
-  <div class="progress" id="progress"></div>
 </section>
 
 <div class="marquee" aria-hidden="true">
@@ -612,7 +616,8 @@ $('#yr').textContent = new Date().getFullYear();
 
 /* nav */
 const nav = $('#nav');
-addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), {passive:true});
+function onScroll(){ const on = scrollY > 40; nav.classList.toggle('scrolled', on); document.body.classList.toggle('scrolled', on); }
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
 $('#burger').onclick = () => { const o = nav.classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
 document.querySelectorAll('#menu a').forEach(a => a.onclick = () => nav.classList.remove('open'));
 
